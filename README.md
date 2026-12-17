@@ -4,7 +4,7 @@ Gnutools for Xinuos OpenServer 6 Definitive
 
 这是一个在 Xinuos OpenServer 6 Definitive 操作系统上的开源工具合集，包括
 
-## 编译器 & C/C++ 工具链（版本：16.2.0）
+## 编译器 & C/C++ 工具链（版本：gcc 16.2.0 ， binutils 2.38.2）
 
 - `gcc` / `g++`、`i386-sco-sysv5-gcc` / `i386-sco-sysv5-g++`
 - `cpp`、`c++`
