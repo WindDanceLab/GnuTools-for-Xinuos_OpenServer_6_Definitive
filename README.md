@@ -1,5 +1,8 @@
 # GnuTools-for-Xinuos_OpenServer_6_Definitive
 Gnutools for Xinuos OpenServer 6 Definitive
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/ce4bcb37-41bd-49f0-a790-401dc47182b4" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a0063b14-156f-4eef-b892-6529971700f8" />
+
 
 
 这是一个在 Xinuos OpenServer 6 Definitive 操作系统上的开源工具合集，包括
